@@ -1,4 +1,4 @@
-# Student Marks and Grade Calculator
+ # Student Marks and Grade Calculator
 
 <p align="center">
   <strong>Calculate Marks. Track Performance. Understand Grades.</strong>
